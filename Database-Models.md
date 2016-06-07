@@ -18,7 +18,7 @@ The leaderboard will undoubtedly require the concept of a *User*, the initial de
 
 *Be mindful of protecting user passwords with best practices such as hashing and salting.*
 
-Users have a ~badges~ array that maps to a *Badges* table:
+Users have a `badges` array that maps to a *Badges* table:
 
 ## Badges
 
