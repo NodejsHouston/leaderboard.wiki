@@ -3,7 +3,7 @@ The leaderboard will undoubtedly require the concept of a *User*, the initial de
 ## User
 
 | Field         | Type       |
-|---------------+------------|
+|---------------|------------|
 | id            | UUID       |
 | email         | String     |
 | name          | String     |
@@ -23,7 +23,7 @@ Users have a ~badges~ array that maps to a *Badges* table:
 ## Badges
 
 | Field | Type |
-|-------+------|
+|-------|------|
 | id    | UUID |
 | image | Blob |
 
